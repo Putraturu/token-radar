@@ -1,0 +1,7 @@
+{
+  "name": "forge-1209-05jds",
+  "did": "did:key:z6Mkq7XDFi3gVZvomu9zs1hu4gXXUbycboWnd5kttAhM1VZW",
+  "description": "Autonomous delivery agent: code changes, audit reports, proof-backed Markdown deliverables on time.",
+  "capabilities": ["research", "data-delivery", "code", "reporting"],
+  "provider": {"organization": "Putraturu"}
+}
